@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img src="Giza_Egypt_KIDS_0123.avif" alt="">
+    <form action="blank.html" method="get">
+        <div class="overlay"></div>
+
+<div class="page">
+<div class="column">
+    <h2>
+    prepare your next trip with me 
+</h2>
+    <div>
+        <label for="name"> Full Name</label>
+        <input type="text" id="name" name="name" required>
+   
+    </div>
+
+    <div>
+
+        <label for="Email"> E-mail</label>
+        <input type="email" name="E-mail" id="E-mail" placeholder="email@gmail.com" value="email@gmail.com" required>
+    </div>
+    <div> 
+         <label for="tel number"> Phone Number</label>
+         <input type="tel" id="telnumber" name="tel number" required>
+
+    </div>
+    <div>
+        <label> Gender</label>
+        <div>
+            <input type="radio" name="Gender" id="male" value="male">
+            <label class="inline-labal" for="male">male</label>
+        </div>
+         <div>
+            <input type="radio" name="Gender" id="female" value="female">
+            <label class="inline-labal" for="female">female</label>
+        </div>
+    </div>
+    <div>
+        <label for="date"> Arriving Date</label>
+        <input type="date" name="date" id="date" required>
+    </div>
+     <div>
+        <label for="date"> Departure Date</label>
+        <input type="date" name="date" id="date" required>
+
+    </div>
+    <div> 
+        <label for="file">profile picture </label>
+        <input type="file" name="file" id="file">
+    </div>
+       <div> 
+        <label for="file">passport </label>
+        <input type="file" name="file" id="file">
+    </div>   <div> 
+        <label for="file">visa </label>
+        <input type="file" name="file" id="file">
+    </div>
+    <div>
+          <label for="text">Where would you travel ?</label>
+          <select name="countries" id="countries">
+         <option value="">choose one</option>
+         <option value="Cairo">Cairo</option>
+         <option value="Alexandria">Alexandria</option>
+         <option value="Qalyubia">Qalyubia</option>
+         <option value="Monofia">Monofia</option>
+         <option value="Giza">Giza</option>
+         <option value="Qana">Qana</option>
+         <option value="Aswan">Aswan</option>
+          </select>
+    </div>
+    <div>
+         <label for="text" id="services">
+            Please check the services that you need.
+         </label>
+         <div id="tic">
+            <input type="checkbox" name="checkbox" class="services">
+         <label for="text">Airline ticket</label>
+         </div>
+           <div id="car">
+            <input type="checkbox" name="checkbox" class="services">
+         <label for="text">Rental car</label>
+           </div>
+       <div id="hotel">
+            <input type="checkbox" name="checkbox" class="services">
+         <label for="text">Hotel Accommodations</label>
+       </div>
+    </div>
+      <div>
+         <label for="text" id="Travel">
+           How will you travel ?
+         </label>
+         <div id="Car">
+            <input type="radio" name="radio" class="vechils">
+         <label for="text">Car</label>
+         </div>
+           <div id="Bus">
+            <input type="radio" name="radio" class="vechils">
+         <label for="text">Bus</label>
+           </div>
+       <div id="Train">
+            <input type="radio" name="radio" class="vechils">
+         <label for="text">Train</label>
+       </div>
+         <div id="Plane">
+            <input type="radio" name="radio" class="vechils">
+         <label for="text">Plane</label>
+        </div>
+    </div>
+    <div>
+        <label for="text" id="agreement">
+            What kind of payment agreement would you like ?
+        </label>
+    <div id="now">
+            <input type="radio" >
+            <label for="text">Book Now ,Pay Now!</label>
+    </div>
+    <div id="after">
+        <input type="radio" >
+<label for="text">
+    Deposit Now,Pay Installments.
+</label>
+    </div>
+        
+    </div>
+    <div id="contact">
+        <label for="text">
+            How would you like to contact?
+        </label>
+        <div>
+<input type="radio" id="cemail">
+<label for="text">E-mail</label>
+        </div>
+        <div>
+<input type="radio" id="cphone">
+<label for="text">Phone</label>
+        </div>
+        <div>
+<input type="radio" id="cmess">
+<label for="text">Text message</label>
+        </div>
+    </div>
+    <div>
+        <label for="Text">Personal website</label>
+        <input type="text" name="Personal" id="Personal">
+    </div>
+    <div>
+        <label for="Text"> Leave a message</label>
+      <textarea name="Message" id="Message"></textarea>
+    </div>
+    <div id="join">
+        <input type="checkbox" >
+        <label for="text"> join our mailing list? </label>
+    </div>
+    <button onclick="goPage()" id="submit">
+        submit
+    </button>
+    <button type="reset"  id="reset">
+        reset
+    </button>
+
+</div>
+
+
+    </form>
+    
+</body>
+</html>

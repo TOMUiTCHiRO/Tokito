@@ -1,0 +1,211 @@
+body{
+    display: flex;
+    justify-content: center;        
+    height: 100vh;  
+       transition: opacity 0.5s ease;      
+}
+.fade-out{
+    opacity: 0;
+}
+img{ 
+    position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+   
+}
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: -1;
+        }
+.column{
+    width: 600px;
+    background-color: burlywood;
+}
+h2,h1{
+text-align: center;
+
+}
+label{
+    font-weight: 900;
+    color:blue;
+    padding-bottom: 10px;
+}
+input{
+      padding-bottom: 10px;
+      color: blue;
+      background-color: rgb(197, 113, 3);
+}
+#name{
+    border-style: dashed;
+  border-color:black ;
+  margin-bottom: 10px;
+  width: 99%;
+}
+#E-mail{
+     border-style: dashed;
+  border-color:black ;
+  border-radius: 2px;
+  margin-bottom: 10px;
+  width: 99%;
+}
+#telnumber{
+      border-style: dashed;
+  border-color:black ;
+  border-radius: 2px;
+  margin-bottom: 10px;
+  width: 99%;
+}
+.inline-labal{
+    font-weight: 900;
+    font-style: italic;
+    font-size: large;
+    display: inline-block;
+    margin-top: 10px;
+}
+#date{
+    width: 99%;
+     border-style: dashed;
+  border-color:black ;
+  border-radius: 2px;
+  margin-bottom: 10px;
+}
+#file{
+    width: 99%;
+    border: 2px;
+    border-radius: 2px;
+    border-color: black;
+    border-style: dashed;
+    align-self: center;
+    margin-bottom: 10px;
+}
+select{
+    width: 99%;
+    height: 30px;
+     border: 2px;
+    border-radius: 2px;
+    border-color: black;
+    border-style: dashed;
+    background-color: rgb(197, 113, 3);
+}
+option{
+    height: 30px;
+     border: 2px;
+    border-radius: 2px;
+    border-color: black;
+    border-style: dashed;
+    margin-bottom:5px ;
+    background-color: rgb(197, 113, 3);
+}
+
+#tic{
+    display: inline-block;
+   width: 99%;
+   margin-top: 5px;
+   margin-bottom: 5px;
+}
+#car{
+    display: inline-block;
+    width: 99%;
+     margin-bottom: 5px;
+}
+#hotel{
+    display: inline-block;
+    width: 99%;
+     margin-bottom: 5px;
+}
+#Travel{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+#Car{
+    display: inline-block;
+    width: 99%;
+     margin-bottom: 5px;
+}
+#Bus{
+    display: inline-block;
+    width: 99%;
+     margin-bottom: 5px;
+}
+#Train{
+    display: inline-block;
+    width: 99%;
+     margin-bottom: 5px;
+}
+#Plane{
+    display: inline-block;
+    width: 99%;
+     margin-top: 5px;
+}
+#agreement{
+    width: 99%;
+}
+#now{
+display: inline-block;
+margin-top: 10px;
+margin-bottom: 10px;
+width: 99%;
+}
+#after{
+display: inline-block;
+margin-bottom: 10px;
+width: 99%;
+}
+#contact{
+    width: 99%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#cmail{
+    display: inline-block;
+margin-top: 10px;
+margin-bottom: 10px;
+width: 99%;
+}
+#Personal{
+    width: 99%;
+     border: 2px;
+    border-radius: 2px;
+    border-color: black;
+    border-style: dashed;
+    align-self: center;
+    margin-bottom: 10px;
+}
+#Message{
+    width: 99%;
+    height: 100px;
+    background-color:rgb(197, 113, 3) ;
+}
+#submit{
+    width: 50%;
+    color: black;
+    background-color: blue;
+    border-radius: 6px;
+    margin-top: 10px;
+    height: 40px;
+   margin-left: 25%;
+}
+#reset{
+     width: 50%;
+    color: black;
+    background-color: blue;
+    border-radius: 6px;
+    margin-top: 10px;
+    height: 40px;
+   margin-left: 25%;
+  
+}
+#join{
+    display: inline-block;
+     width: 99%;
+     margin-top: 5px;
+}
